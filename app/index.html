@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DealHound — Black Friday deal finder</title>
+<link rel="stylesheet" href="style.css">
+<script type="module" src="main.js"></script>
+</head>
+<body>
+<header class="masthead">
+  <div class="wrap">
+    <a class="brand" href="#/">DealHound</a>
+    <p class="tagline">Black Friday deals, checked by hand — no inflated “was” prices.</p>
+  </div>
+</header>
+<div class="wrap">
+  <section class="controls" aria-label="Find a deal">
+    <label>Search <input id="q" type="search" placeholder="Try “AirPods” or “OLED”" autocomplete="off"></label>
+    <label>Category <select id="cat"><option value="">All categories</option></select></label>
+    <label>Store <select id="store"><option value="">All stores</option></select></label>
+    <label>Discount <select id="minoff">
+      <option value="0">Any discount</option>
+      <option value="25">25% off or more</option>
+      <option value="40">40% off or more</option>
+      <option value="50">50% off or more</option>
+    </select></label>
+    <label>Verdict <select id="verdict">
+      <option value="">Any verdict</option>
+      <option value="new-low">New lows only</option>
+      <option value="strong+">Strong or better</option>
+    </select></label>
+    <label>Sort <select id="sort">
+      <option value="verdict">Best verdict first</option>
+      <option value="pct">Biggest % off</option>
+      <option value="save">Biggest $ saving</option>
+      <option value="price">Lowest price</option>
+    </select></label>
+  </section>
+  <div id="stats"></div>
+  <main id="app"></main>
+  <footer>
+    <p>Every price on this page was checked on <strong>27 Nov 2026</strong> in the store or deals source named on each deal. Prices move all day on Black Friday — check the price at checkout before you buy.</p>
+    <p>How a deal earns its verdict: <strong>NEW LOW</strong> is the lowest price ever tracked for that product. <strong>STRONG DEAL</strong> is a deep cut worth acting on. <strong>ROUTINE</strong> is a small cut, or a big percentage off a list price the product rarely sells at.</p>
+    <p>DealHound is an independent finder. It is not affiliated with Amazon, Best Buy, Walmart, Target, Costco, Hoka or Kate Spade.</p>
+  </footer>
+</div>
+</body>
+</html>
